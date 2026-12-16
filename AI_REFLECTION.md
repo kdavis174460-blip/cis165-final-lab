@@ -1,16 +1,15 @@
 1.) Tools used: Identify any AI tools you used and what you used them for, or state that you did not use AI.
 
-I did use Replit to review my code to make sure I would not have any problems before running the program. Writing the program was straightforward enough and was easy to navigate after knowing the data types and output in C++
+I used Replit to help me incorporate the for loop and to thoroughly explain the steps needed to create this program so it can run smoothly.
 
 2.) One decision: Describe one suggestion, correction, or design decision and explain what you accepted, changed, or rejected.
 
-One correction was the output and mistake they found when writing out std::cout <<. I accepted the correction because the program would have had an error if I did not fix it. 
-
+One suggestion I used was making sure it for loop runs smoothly and count the array elements strictly less than the target. The reason I accepted this suggestion was to make sure I followed the directions in order for the program to function properly.
 
 3.) Verification: Identify a specific output comparison, test, warning, or compiler result you used.
 
-I looked back at the requirements along with examples and checked that each part was there and answered. 
+By using the original example, I was able to check. Along with my additional array with repeated/negative values.
 
 4.) Learning: Explain one thing you can now do or describe yourself and one thing you still need to practice.
 
-One thing I can do now is make sure my program is easy to read and understand along with writing the output in C++. However, one thing I still need to practice is catching my mistakes with the use of AI. 
+One thing I can do now is use a for loop and compare when a value is below a certain target. However, one thing I still need to practice is arrays.
