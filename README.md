@@ -3,7 +3,7 @@ Name: Kamryn Davis
 
 Course section: CIS-165-W099
 # Step-by-Step Process
-  	reverse_array.cpp 
+    sort_students.cpp 
     (1)Reads all three fields for each record: name, ID, and GPA     
   	(2) Store the records in arrays and process them with loops 
   	(3) Write records in student.txt and have it in the working directory 
@@ -16,11 +16,12 @@ Restored it back to its original values, even though the test table also records
 
 | Value Used | Expected Results | Actual Output | Match or Fix |
 | --- | --- | --- |  --- |
-| [1,4,9,16,9,7,4,9,11] | [11,9,4,7,9,16,9,4,1] | [11,9,4,7,9,16,9,4,1] |Match |
- | [1,2,3,4] with temporary SIZE 4 | [4,3,2,1]; checks even length. | [4,3,2,1]; checks even length.  | Match |
-|[5] with temporary SIZE 1 | [5]; no swaps needed. | [5]; no swaps needed. | Match |
- | [3,-2,3,0,-5]| [-5,0,3,-2,3] | [-5,0,3,-2,3] | Match |
- |[9,20,11,19,18,2,7,7,7,17] | [17,7,7,2,18,19,11,20,9] | [17,7,7,2,18,19,11,20,9] | Match |
+| Assigned five records| Alex 1023 3.8; Brian 1033 3.6; John 1001 3.9; Maria 1044 3.2; Zoe 1066 2.7. | Alex 1023 3.8; Brian 1033 3.6; John 1001 3.9; Maria 1044 3.2; Zoe 1066 2.7. |Match |
+ | Assigned records already in sorted order |Same five records and pairings, in the same order. | Same five records and pairings, in the same order.  | Match |
+|[Temporarily missing or renamed student.txt | Clear file-open error; program does not claim success. | Clear file-open error; program does not claim success. | Match |
+ | Assigned records in reverse name order| Same expected ascending records; checks multiple moves/swaps. | Same expected ascending records; checks multiple moves/swaps. | Match |
+ |Priya 20245 3.5, Omar 2012 2.9, Lena 2031 3.1, Hugo 2058 4.0, Nadia 2020 3.3 | Hugo 2058 4.0, Lena 2031 3.1, Nadia 2020 3.3, Omar 2021 2.9, Priya 2045 3.5 average 3.36 | Hugo 2058 4.0, Lena 2031 3.1, Nadia 2020 3.3, Omar 2021 2.9, Priya 2045 3.5 average 3.36 | Match |
+ 
 
 # How To Run The Program 
 	1.Copy the code from the file 
